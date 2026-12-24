@@ -783,9 +783,11 @@ button,a,[role=button]{touch-action:manipulation}
 .pm #impact .sh,.pm #next .sh{margin-bottom:12px}
 .pm #next .g7b li{padding-top:7px;padding-bottom:7px}.pm #next .g7b li::before{top:18px}.pm #next .g7b li .pl{top:9px}
 /* cover: keep the side cards' captions clear of the middle card */
-.pc:nth-child(1){left:-3%;top:10%}.pc:nth-child(3){left:56%;top:10%}
-.pc:nth-child(1) .cp{right:40%;padding-inline:12px}
-.pc:nth-child(3) .cp{left:40%;padding-inline:12px}
+.pc:nth-child(1){left:-1%;top:10%}.pc:nth-child(3){left:54%;top:10%}
+@media(min-width:861px){.cover{column-gap:clamp(24px,3.2vw,48px)}}
+@media(min-width:861px) and (max-width:999px){.pc:nth-child(odd) .cp small{display:none}}
+.pc:nth-child(1) .cp{right:41%;padding-inline:10px}
+.pc:nth-child(3) .cp{left:41%;padding-inline:10px}
 .pc:nth-child(odd) .cp small{flex-wrap:wrap;gap:0 6px}
 .pc .cp small{color:rgba(255,255,255,.85);text-shadow:0 1px 4px rgba(0,0,0,.9)}
 @media(max-width:640px){.sh h2,.scn-h h2{line-height:1.34}}
