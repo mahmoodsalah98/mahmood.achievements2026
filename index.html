@@ -725,7 +725,7 @@ html{scrollbar-color:rgba(212,255,58,.35) #00130f;scrollbar-width:thin}
 .goal27 p{margin:2px 0 0;color:var(--ne);font-size:clamp(16px,1.5vw,20px)}
 .amb .dt li.add::before{display:none}
 .amb .dt li .pl{position:absolute;right:-3px;top:.28em;font-style:normal;font-size:13px;line-height:1.6;color:transparent;text-shadow:0 0 0 var(--ne)}
-.pm #next .goal27{margin-bottom:10px}
+.pm #next .goal27{margin-bottom:0}
 .pm #next.ask .goal27{display:none}
 /* ===== smoothness ===== */
 @property --mx{syntax:"*";inherits:false}
@@ -738,6 +738,18 @@ button,a,[role=button]{touch-action:manipulation}
 .rng{touch-action:pan-y}
 .vw,.sr,.sr ul{overscroll-behavior:contain}
 @media (hover:none),(pointer:coarse){.gb>i::before{display:none}}
+/* 2027 tree: main goal box with its two goals under it */
+.goal27{margin:0}
+.goal27 .g27{text-align:center;padding:clamp(16px,2.2vw,26px) 18px;border-radius:24px;border:2px solid rgba(212,255,58,.6);background:linear-gradient(180deg,rgba(212,255,58,.12),rgba(0,177,94,.07));box-shadow:0 0 44px -14px rgba(212,255,58,.55)}
+.amb{grid-template-columns:minmax(0,1fr);gap:18px}
+.amb .ls{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-top:36px}
+.amb .ls::before{content:"";position:absolute;top:0;left:calc(50% - 1px);width:2px;height:19px;background:rgba(212,255,58,.6)}
+.amb .ls::after{content:"";position:absolute;top:17px;left:calc(25% - 5px);right:calc(25% - 5px);height:2px;background:rgba(212,255,58,.6)}
+.amb .ls button{position:relative;justify-content:center;text-align:center;min-width:0;border-color:rgba(212,255,58,.28)}
+.amb .ls button::before{content:"";position:absolute;left:calc(50% - 1px);bottom:calc(100% + 1px);width:2px;height:18px;background:rgba(212,255,58,.6)}
+.amb .ls button.on::after{content:"";position:absolute;left:calc(50% - 1px);top:calc(100% + 1px);width:2px;height:18px;background:var(--ne);box-shadow:var(--glow)}
+@media (min-width:900px){.amb .dt ul{display:block;columns:2;column-gap:44px}.amb .dt li{break-inside:avoid;margin-bottom:10px}}
+@media (max-width:560px){.amb .ls{gap:10px}.amb .ls::after{left:calc(25% - 3px);right:calc(25% - 3px)}.amb .ls button{flex-direction:column;gap:4px;padding:12px 8px;border-radius:16px}.amb .ls button .no{font-size:20px}.amb .ls button b{font-size:14px;line-height:1.55}}
 </style>
 </head>
 <body>
@@ -843,8 +855,8 @@ setTimeout(end,3200);})();</script>
 <section class="sec" id="next">
  <div class="dots"></div>
  <div class="wrap">
-  <div class="sh rv"><div class="k"><b></b>2027</div><h2>ما أتطلع إليه <strong>في العام القادم</strong></h2><p>هذا الملف يعرض أعمال 2026، ويعرض ما أطمح إلى بنائه فوقها في 2027. وأتطلع إلى مراجعة هذه الأهداف معكم في منتصف العام.</p></div>
-  <div class="goal27 rv"><h3>تفعيل منظومة إحياء الذكية</h3><p>من صكّ الأرض إلى مفتاح العميل</p></div>
+  <div class="sh rv"><div class="k"><b></b>2027</div><h2>ما أتطلع إليه <strong>في العام القادم</strong></h2><p>هذا الملف يعرض أعمال 2026، ويعرض ما أطمح إلى بنائه فوقها في 2027. وأتطلع إلى مراجعة هذه الأهداف معكم.</p></div>
+  <div class="goal27 rv"><div class="g27"><h3>تفعيل منظومة إحياء الذكية</h3><p>من صكّ الأرض إلى مفتاح العميل</p></div></div>
   <div class="amb rv" id="amb"></div>
   <div class="note27 pn rv">يسعدني أن تكون هذه الإنجازات جزءًا من تقييم هذا العام، وأن تمهّد لمرحلة جديدة أتولّى فيها <strong>مسؤوليات أكبر</strong> بمسمًّى وتقدير يتناسبان معها، معتزًّا بثقتكم ودعمكم الذي كان دافعًا لكل ما تحقّق.</div>
  </div>
